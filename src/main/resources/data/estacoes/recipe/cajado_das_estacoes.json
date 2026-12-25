@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "estacoes:semente_primavera"
+    },
+    {
+      "item": "estacoes:semente_verao"
+    },
+    {
+      "item": "estacoes:semente_outono"
+    },
+    {
+      "item": "estacoes:semente_inverno"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    }
+  ],
+  "result": {
+    "id": "estacoes:cajado_das_estacoes",
+    "count": 1
+  }
+}

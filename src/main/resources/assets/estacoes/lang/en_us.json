@@ -1,0 +1,10 @@
+{
+  "item.estacoes.semente_primavera": "Spring Seed",
+  "item.estacoes.semente_verao": "Summer Seed",
+  "item.estacoes.semente_outono": "Autumn Seed",
+  "item.estacoes.semente_inverno": "Winter Seed",
+  "item.estacoes.cajado_das_estacoes": "Staff of Seasons",
+  "item.estacoes.ovo_relojoeiro": "Hollow Clockmaker Spawn Egg",
+  "entity.estacoes.relojoeiro_oco": "Hollow Clockmaker",
+  "itemGroup.estacoes": "Seasons"
+}

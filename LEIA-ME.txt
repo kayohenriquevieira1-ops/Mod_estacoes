@@ -1,0 +1,14 @@
+CAJADO DAS ESTAÇÕES - Fabric 1.21.1 (código-fonte, ainda não compilado)
+
+Como gerar o .jar
+1. Instale o JDK 21 e o Gradle 8.10.
+2. Abra o terminal nesta pasta e rode: gradle build
+3. O mod estará em build/libs/estacoes-1.0.0.jar
+4. Coloque na pasta "mods" junto com a Fabric API.
+
+No jogo (há uma aba criativa "Estações")
+- Sementes: semente de trigo + diamante + muda de carvalho (Primavera),
+  pó de blaze (Verão), abóbora (Outono) ou bloco de neve (Inverno).
+- Cajado: as 4 sementes + vara de blaze.
+- Botão direito usa o poder; agachado + botão direito troca a estação.
+- Chefe: use o ovo do Relojoeiro Oco (fora do modo pacífico).
